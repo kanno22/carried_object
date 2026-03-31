@@ -1,1 +1,0 @@
-# carried_object
