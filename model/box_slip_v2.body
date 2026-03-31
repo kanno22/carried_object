@@ -1,0 +1,26 @@
+format: ChoreonoidBody
+formatVersion: 1.0
+
+name: "box_slip_v2"
+rootLink: BOX
+links:
+  -
+    name: BOX
+    jointType: free
+    translation: [ 0, 0, 0.5475]#0.4425+0.04/2+0.17/2
+    mass: 0.025
+    inertia: [
+      6.67E-6, 0,       0,
+      0,       6.67E-6, 0,
+      0,       0,      6.67E-6 ]
+    material: box_slip_v2
+    elements:
+      Shape:
+        geometry:
+          type: Box
+          size: [ 0.04, 0.04, 0.04]#0.057
+        appearance: &BodyAppearance
+          material:
+            diffuseColor: [ 0.1, 0.9, 0.1 ]
+            specularColor: [ 0.1, 0.9, 0.1 ]
+            shininess: 0.6

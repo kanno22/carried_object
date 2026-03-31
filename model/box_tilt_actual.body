@@ -1,0 +1,26 @@
+format: ChoreonoidBody
+formatVersion: 1.0
+
+name: "box_tilt_actual"
+rootLink: BOX
+links:
+  -
+    name: BOX
+    jointType: free
+    translation: [ 0, 0, 0.5525 ] #0.4425+0.1+0.08/2
+    mass: 0.014
+    inertia: [
+      4.29E-6, 0,       0,
+      0,       2.06E-6, 0,
+      0,       0,      3.15E-6 ]
+    material: box_tilt_v1
+    elements:
+      Shape:
+        geometry:
+          type: Box
+          size: [ 0.02, 0.048, 0.037]
+        appearance: &BodyAppearance
+          material:
+            diffuseColor: [ 0.9, 0.1, 0.1 ]
+            specularColor: [ 0.9, 0.1, 0.1 ]
+            shininess: 0.6
